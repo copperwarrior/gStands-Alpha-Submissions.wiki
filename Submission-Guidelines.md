@@ -1,4 +1,4 @@
-[[_TOC_]]
+
 
 # Overview
 This page goes over the various rules and requirements for submissions to the gStands repository. Any submissions that violate these rules are subject to being rejected.
